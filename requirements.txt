@@ -1,0 +1,6 @@
+streamlit
+easyocr
+numpy
+opencv-python-headless
+Pillow
+pyspellchecker
